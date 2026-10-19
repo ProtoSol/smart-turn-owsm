@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite Smart Turn and OWSM v4."
+title: "Smart Turn — OWSM"
+abstract: "End-of-turn detection with the Smart Turn classification head on the OWSM v4 encoder, fine-tuned for Indian languages and English."
+type: software
+license: BSD-2-Clause
+authors:
+  - alias: ProtoSol
+references:
+  - type: software
+    title: "Smart Turn: an open source, community-driven, native audio turn detection model"
+    authors:
+      - name: Daily
+    url: "https://github.com/pipecat-ai/smart-turn"
+    license: BSD-2-Clause
+  - type: conference-paper
+    title: "OWSM v4: Improving Open Whisper-Style Speech Models via Data Scaling and Cleaning"
+    authors:
+      - family-names: Peng
+        given-names: Yifan
+      - family-names: Muhammad
+        given-names: Shakeel
+      - family-names: Sudo
+        given-names: Yui
+      - family-names: Chen
+        given-names: William
+      - family-names: Tian
+        given-names: Jinchuan
+      - family-names: Lin
+        given-names: Chyi-Jiunn
+      - family-names: Watanabe
+        given-names: Shinji
+    collection-title: "Proceedings of INTERSPEECH"
+    year: 2025

@@ -1,0 +1,29 @@
+# NOTICE
+
+This repository combines two upstream works. Please attribute both when you publish,
+redistribute or build on this code.
+
+## 1. Smart Turn (BSD-2-Clause, Copyright (c) 2024-2025, Daily)
+
+- https://github.com/pipecat-ai/smart-turn
+- Provides the end-of-turn head design: attention pooling + MLP binary classifier over an
+  8 s window, complete/incomplete labels, and the training / ONNX workflow.
+
+The following code is adapted from Smart Turn and remains under its BSD-2-Clause
+license:
+
+- `smart_turn_datasets.py` — dataset loading and background-noise augmentation
+- `owsm_backbone.py` — the attention-pool + MLP classification head and weighted BCE loss
+
+The English / v3.2 training data used here is also Smart Turn's and is not redistributed in
+this repository. Download it from https://huggingface.co/pipecat-ai/datasets
+
+## 2. OWSM v4 / ESPnet
+
+- ESPnet (Apache-2.0): https://github.com/espnet/espnet
+- OWSM v4 base model (CC-BY-4.0): https://huggingface.co/espnet/owsm_v4_base_102M
+
+OWSM v4 provides the speech encoder backbone. Model weights are not distributed in this
+repository; checkpoints produced by this code contain fine-tuned OWSM v4 encoder weights,
+which remain subject to the OWSM model's CC-BY-4.0 terms (attribution required) if shared.
+See `CITATION.cff` for the paper citations.

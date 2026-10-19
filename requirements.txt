@@ -1,0 +1,20 @@
+# OWSM v4 Smart Turn training (conda env: smart-turn-owsm)
+torch==2.5.1
+torchaudio
+transformers[torch]==4.48.2
+datasets==3.2.0
+scikit-learn==1.6.1
+seaborn
+matplotlib
+numpy
+librosa
+soundfile
+wandb
+onnx
+onnxruntime
+tqdm
+
+# OWSM-specific
+espnet>=202412
+espnet-model-zoo
+huggingface_hub

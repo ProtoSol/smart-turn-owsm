@@ -1,0 +1,42 @@
+{
+  "onnx_path": "outputs/owsm-tt-ver2-01/final_model/exports/model_int8_static_calib1024.onnx",
+  "encoder_backbone": "owsm_v4_base",
+  "by_language": {
+    "ben": {
+      "f1": 0.8093183779119931,
+      "samples": 1000
+    },
+    "eng": {
+      "f1": 0.9201371876531113,
+      "samples": 7820
+    },
+    "guj": {
+      "f1": 0.9545454545454546,
+      "samples": 1400
+    },
+    "hin": {
+      "f1": 0.8896848137535817,
+      "samples": 1284
+    },
+    "kan": {
+      "f1": 0.9263759828448892,
+      "samples": 1400
+    },
+    "mal": {
+      "f1": 0.9031318281136198,
+      "samples": 1400
+    },
+    "mar": {
+      "f1": 0.796092796092796,
+      "samples": 774
+    },
+    "tam": {
+      "f1": 0.9326718639262934,
+      "samples": 1400
+    },
+    "tel": {
+      "f1": 0.9667979741136747,
+      "samples": 1800
+    }
+  }
+}

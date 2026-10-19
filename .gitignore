@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Secrets — never commit API keys
+*-api.txt
+*-api-keys.txt
+
+# Caches / logs
+.cache/
+wandb/
+*.log
+.pytest_cache/
+
+# Training intermediates
+outputs/
+checkpoints/
+model/
+
+# Model weights are kept private (only model/backbone_config.json is committed)
+*.pt
+*.pth
+*.onnx
+
+# Evaluation output
+eval_results.json
+indian_languages_eval.json
+
+# Local data (not shipped)
+smart-turn-data-*/
+datasets/
+background_noise/
+baselines/
+generated_sentences/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
